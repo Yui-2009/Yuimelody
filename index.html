@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Yuimelody Radio</title>
+  <style>
+    :root {
+      --bg-color: #121212;
+      --card-bg: #1e1e1e;
+      --text-main: #ffffff;
+      --text-sec: #aaaaaa;
+      --accent-yui: #ff9f0a;
+      --accent-tomoko: #8a2be2;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    h1 { text-align: center; color: var(--accent-yui); margin-bottom: 5px; }
+    p.subtitle { text-align: center; color: var(--text-sec); margin-top: -10px; font-size: 0.9em; }
+    .host-card {
+      background-color: var(--card-bg);
+      border-radius: 12px;
+      padding: 15px;
+      margin-bottom: 30px;
+      border-left: 5px solid transparent;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+    .host-yui { border-left-color: var(--accent-yui); }
+    .host-tomoko { border-left-color: var(--accent-tomoko); }
+    .host-name { font-weight: bold; font-size: 1.3em; display: block; margin-bottom: 5px; }
+    .host-desc { color: var(--text-sec); font-size: 0.9em; margin-bottom: 15px; line-height: 1.4; }
+    .track-item {
+      background: #2a2a2a;
+      padding: 12px;
+      margin-bottom: 8px;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #333;
+    }
+    .track-item:last-child { border-bottom: none; }
+    .track-info strong { color: var(--text-main); font-size: 1em; }
+    .track-info span { color: var(--text-sec); font-size: 0.85em; display: block; }
+    audio { width: 60%; }
+    @media (max-width: 400px) {
+      audio { width: 100%; margin-top: 10px; }
+      .track-item { flex-direction: column; align-items: flex-start; gap: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Yuimelody Radio</h1>
+  <p class="subtitle">Только лучшие треки от наших ведущих</p>
+
+  <!-- Юи -->
+  <div class="host-card host-yui">
+    <span class="host-name">🎵 Юи Хирасава</span>
+    <span class="host-desc">Добрые, веселые и атмосферные треки. Заряжает энергией!</span>
+    
+    <div class="track-item"><div class="track-info"><strong>Трек 1: Утренний свет</strong><span>Атмосферный инди-рок</span></div><audio controls src="music/yui/track1.mp3"></audio></div>
+    <div class="track-item"><div class="track-info"><strong>Трек 2: Легендарный хит</strong><span>Классика для хорошего настроения</span></div><audio controls src="music/yui/track2.mp3"></audio></div>
+    <div class="track-item"><div class="track-info"><strong>Трек 3: Тихий вечер</strong><span>Спокойная мелодия</span></div><audio controls src="music/yui/track3.mp3"></audio></div>
+    <div class="track-item"><div class="track-info"><strong>Трек 4: Дорога вперед</strong><span>Мотивирующий ритм</span></div><audio controls src="music/yui/track4.mp3"></audio></div>
+    <div class="track-item"><div class="track-info"><strong>Трек 5: Финал дня</strong><span>Уютная концовка</span></div><audio controls src="music/yui/track5.mp3"></audio></div>
+  </div>
+
+  <!-- Томоко -->
+  <div class="host-card host-tomoko">
+    <span class="host-name">🌑 Томоко Куроки</span>
+    <span class="host-desc">Мрачные, глубокие и тревожные звуки. Для тех, кто понимает.</span>
+    
+    <div class="track-item"><div class="track-info"><strong>Трек 1: Тени прошлого</strong><span>Лоу-фай эмбиент</span></div><audio controls src="music/tomoko/track1.mp3"></audio></div>
+    <div class="track-item"><div class="track-info"><strong>Трек 2: Холодный ветер</strong><span>Экспериментальная электроника</span></div><audio controls src="music/tomoko/track2.mp3"></audio></div>
+    <div class="track-item"><div class="track-info"><strong>Трек 3: Одиночество в сети</strong><span>Звуки пустых коридоров</span></div><audio controls src="music/tomoko/track3.mp3"></audio></div>
+    <div class="track-item"><div class="track-info"><strong>Трек 4: Глухой стук</strong><span>Тяжелый бит</span></div><audio controls src="music/tomoko/track4.mp3"></audio></div>
+    <div class="track-item"><div class="track-info"><strong>Трек 5: Последний вздох</strong><span>Завершающий аккорд</span></div><audio controls src="music/tomoko/track5.mp3"></audio></div>
+  </div>
+</body>
+</html>
