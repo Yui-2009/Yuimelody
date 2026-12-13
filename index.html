@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Yuimelody Radio</title>
+  <style>
+    :root {
+      --bg-color: #121212;
+      --card-bg: #1e1e1e;
+      --text-main: #ffffff;
+      --text-sec: #aaaaaa;
+      --accent-yui: #ff9f0a;
+      --accent-tomoko: #8a2be2;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    h1 { text-align: center; color: var(--accent-yui); margin-bottom: 5px; }
+    p.subtitle { text-align: center; color: var(--text-sec); margin-top: -10px; font-size: 0.9em; }
+    .host-card {
+      background-color: var(--card-bg);
+      border-radius: 12px;
+      padding: 15px;
+      margin-bottom: 30px;
+      border-left: 5px solid transparent;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+    .host-yui { border-left-color: var(--accent-yui); }
+    .host-tomoko { border-left-color: var(--accent-tomoko); }
+    .host-name { font-weight: bold; font-size: 1.3em; display: block; margin-bottom: 5px; }
+    .host-desc { color: var(--text-sec); font-size: 0.9em; margin-bottom: 15px; line-height: 1.4; }
+    .track-item {
+      background: #2a2a2a;
+      padding: 12px;
+      margin-bottom: 8px;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #333;
+    }
+    .track-item:last-child { border-bottom: none; }
+    .track-info strong { color: var(--text-main); font-size: 1em; }
+    .track-info span { color: var(--text-sec); font-size: 0.85em; display: block; }
+    audio { width: 60%; }
+    @media (max-width: 400px) {
+      audio { width: 100%; margin-top: 10px; }
+      .track-item { flex-direction: column; align-items: flex-start; gap: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Yuimelody Radio</h1>
+  <p class="subtitle">Радио Юи и Томоко</p>
+
+  <!-- Секция Юи -->
+  <div class="host-card host-yui">
+    <span class="host-name">🎵 Юи Хирасава</span>
+    <span class="host-desc">Весёлые и энергичные треки!</span>
+    
+    <div class="track-item">
+      <div class="track-info"><strong>Трек 1</strong><span>Первый трек Юи</span></div>
+      <audio controls src="yui1.mp3"></audio>
+    </div>
+    <div class="track-item">
+      <div class="track-info"><strong>Трек 2</strong><span>Второй трек Юи</span></div>
+      <audio controls src="yui2.mp3"></audio>
+    </div>
+    <div class="track-item">
+      <div class="track-info"><strong>Трек 3</strong><span>Третий трек Юи</span></div>
+      <audio controls src="yui3.mp3"></audio>
+    </div>
+    <div class="track-item">
+      <div class="track-info"><strong>Трек 4</strong><span>Четвёртый трек Юи</span></div>
+      <audio controls src="yui4.mp3"></audio>
+    </div>
+    <div class="track-item">
+      <div class="track-info"><strong>Трек 5</strong><span>Пятый трек Юи</span></div>
+      <audio controls src="yui5.mp3"></audio>
+    </div>
+  </div>
+
+  <!-- Секция Томоко -->
+  <div class="host-card host-tomoko">
+    <span class="host-name">🌑 Томоко Куроки</span>
+    <span class="host-desc">Мрачные и глубокие звуки.</span>
+    
+    <div class="track-item">
+      <div class="track-info"><strong>Трек 1</strong><span>Первый трек Томоко</span></div>
+      <audio controls src="tomoko1.mp3"></audio>
+    </div>
+    <div class="track-item">
+      <div class="track-info"><strong>Трек 2</strong><span>Второй трек Томоко</span></div>
+      <audio controls src="tomoko2.mp3"></audio>
+    </div>
+    <div class="track-item">
+      <div class="track-info"><strong>Трек 3</strong><span>Третий трек Томоко</span></div>
+      <audio controls src="tomoko3.mp3"></audio>
+    </div>
+    <div class="track-item">
+      <div class="track-info"><strong>Трек 4</strong><span>Четвёртый трек Томоко</span></div>
+      <audio controls src="tomoko4.mp3"></audio>
+    </div>
+    <div class="track-item">
+      <div class="track-info"><strong>Трек 5</strong><span>Пятый трек Томоко</span></div>
+      <audio controls src="tomoko5.mp3"></audio>
+    </div>
+  </div>
+</body>
+</html>
