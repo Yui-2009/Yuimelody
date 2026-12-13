@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Yuimelody — Все песни мира 🎵</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #1a1a1d;
+      color: #e0e0e0;
+      max-width: 500px;
+      margin: 40px auto;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 { color: #ff9f0a; margin-bottom: 5px; }
+    p { color: #aaaaaa; font-size: 0.9em; }
+    .track-item {
+      background-color: #2d2d30;
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 15px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+      list-style: none;
+    }
+    audio { width: 100%; }
+    .note {
+      margin-top: 30px;
+      font-size: 0.8em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <h1>Yuimelody</h1>
+  <p>Рок, поп и всё, что качает на велосипеде 🚴‍♂️</p>
+
+  <ul style="padding: 0;">
+    <li class="track-item">
+      <strong>Трек 1</strong>
+      <!-- Убедись, что имя файла совпадает с тем, что ты загрузил -->
+      <audio controls src="music/track1.mp3"></audio>
+    </li>
+    <li class="track-item">
+      <strong>Трек 2</strong>
+      <audio controls src="music/track2.mp3"></audio>
+    </li>
+  </ul>
+
+  <div class="note">
+    Если треков больше — просто скопируй блок <code>&lt;li class="track-item"...&gt;</code> и поменяй название и имя файла.
+  </div>
+</body>
+</html>
